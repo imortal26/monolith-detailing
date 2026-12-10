@@ -1,0 +1,117 @@
+{
+  "studio": {
+    "name": "MONOLITH DETAILING",
+    "tagline": "Студия защиты и детейлинга",
+    "city": "Москва",
+    "address": "ул. Промышленная, 11, стр. 4 (бокс № 3)",
+    "workingHours": "Ежедневно с 10:00 до 21:00",
+    "phoneDisplay": "+7 (495) 000-00-00",
+    "phoneRaw": "+74950000000",
+    "telegramUsername": "monolith_detailing",
+    "whatsappPhone": "74950000000",
+    "email": "studio@monolith-detailing.ru",
+    "navigatorUrl": "https://yandex.ru/maps/?text=Москва%20Промышленная%2011",
+    "mapWidgetUrl": ""
+  },
+  "analytics": {
+    "yandexMetrikaId": ""
+  },
+  "forms": {
+    "endpointUrl": "",
+    "web3FormsAccessKey": "",
+    "quizBonus": "Антидождь на переднюю полусферу (стёкла + зеркала) в подарок при записи с сайта"
+  },
+  "services": [
+    {
+      "id": "ppf",
+      "title": "Полиуретановая плёнка",
+      "subtitle": "Защита кузова от сколов, пескоструя и реагентов",
+      "priceFrom": 48000,
+      "duration": "1–2 дня",
+      "materials": "LLumar PPF Gloss, SunTek Ultra",
+      "image": "./images/service-ppf.jpg",
+      "items": [
+        "Толщина полиуретана 190–200 мкм с самовосстановлением",
+        "Подворот плёнки за края деталей без видимых стыков",
+        "Раскрой по электронным лекалам или подрезка с контролем зазора"
+      ]
+    },
+    {
+      "id": "polish",
+      "title": "Восстановительная полировка",
+      "subtitle": "Удаление до 95% рисок, голограмм и матовости лака",
+      "priceFrom": 22000,
+      "duration": "1–2 дня",
+      "materials": "Koch Chemie, Rupes BigFoot",
+      "image": "./images/service-polish.jpg",
+      "items": [
+        "Многоступенчатая коррекция с замером толщины ЛКП",
+        "Выведение глубоких царапин без перегрева и пробития лака",
+        "Подготовка поверхности под керамическое покрытие или плёнку"
+      ]
+    },
+    {
+      "id": "ceramic",
+      "title": "Керамическая защита",
+      "subtitle": "Глубокий мокрый блеск и выраженный гидрофобный эффект",
+      "priceFrom": 24000,
+      "duration": "1 день",
+      "materials": "Gyeon Q² Mohs EVO, Krytex 9H",
+      "image": "./images/service-ceramic.jpg",
+      "items": [
+        "Защита от УФ-выгорания, птичьего помёта и дорожной химии",
+        "Двухслойное или трёхслойное нанесение с ИК-сушкой в боксе",
+        "Облегчённая мойка: грязь и вода сходят с кузова потоком"
+      ]
+    },
+    {
+      "id": "interior",
+      "title": "Глубокая химчистка салона",
+      "subtitle": "Деликатная очистка кожи, алькантары, пластика и текстиля",
+      "priceFrom": 16000,
+      "duration": "1 день",
+      "materials": "Koch Chemie, Colourlock, LeTech",
+      "image": "./images/service-interior.jpg",
+      "items": [
+        "Безопасная чистка паром, торнадором и мягкими кистями",
+        "Консервация матовой кожи и защита от окрашивания джинсами",
+        "Озонация салона и устранение стойких запахов"
+      ]
+    }
+  ],
+  "riskPackages": {
+    "standard": {
+      "name": "Стандарт",
+      "subtitle": "Базовая защита передней части от камней на трассе",
+      "prices": {
+        "sedan": 48000,
+        "crossover": 54000,
+        "suv": 62000
+      },
+      "duration": "1 день",
+      "film": "LLumar / SunTek 190 мкм"
+    },
+    "optima": {
+      "name": "Оптима",
+      "subtitle": "Оптимальный комплект для ежедневной езды по городу и КАД/МКАД",
+      "prices": {
+        "sedan": 68000,
+        "crossover": 76000,
+        "suv": 86000
+      },
+      "duration": "1–2 дня",
+      "film": "LLumar Valor / SunTek Ultra 200 мкм"
+    },
+    "maximum": {
+      "name": "Максимум",
+      "subtitle": "Максимальная защита всей фронтальной и контактной группы",
+      "prices": {
+        "sedan": 195000,
+        "crossover": 225000,
+        "suv": 255000
+      },
+      "duration": "3–5 дней",
+      "film": "Полная оклейка LLumar / SunTek 200 мкм"
+    }
+  }
+}

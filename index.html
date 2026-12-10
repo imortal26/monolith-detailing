@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONOLITH DETAILING — Полиуретановая плёнка, полировка, керамика и химчистка</title>
+  <meta name="description" content="Студия автодетейлинга: оклейка зон риска полиуретаном LLumar и SunTek, восстановительная полировка, керамика 9H и глубокая химчистка салона. Запись на осмотр и онлайн-расчёт.">
+  <meta property="og:title" content="MONOLITH DETAILING — Детейлинг и защита кузова">
+  <meta property="og:description" content="Оклейка полиуретановой плёнкой PPF, полировка, керамика и глубокая химчистка салона с гарантией по договору.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#000000">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/sections.css">
+  <link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="На главную">
+        <span class="brand-name" data-studio-name>MONOLITH DETAILING</span>
+        <span class="brand-sub" data-studio-tagline>Студия защиты и детейлинга</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#risk-zones">Зоны риска</a>
+        <a href="#quiz">Калькулятор</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#studio">Бокс</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+74950000000" data-phone-link data-phone-text data-source="header">+7 (495) 000-00-00</a>
+        <button
+          type="button"
+          class="btn-header-outline"
+          data-open-modal
+          data-modal-title="Запись на осмотр в бокс"
+          data-modal-subtitle="Проверим ЛКП толщиномером, подберём плёнку или керамику и зафиксируем точную смету."
+          data-modal-context="header_booking"
+        >Записаться</button>
+
+        <button
+          type="button"
+          class="mobile-burger"
+          id="mobile-menu-toggle"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" hidden>
+    <div class="mobile-drawer-inner">
+      <button type="button" class="drawer-close" data-close-drawer aria-label="Закрыть меню">×</button>
+      <nav class="drawer-nav">
+        <a href="#services">Услуги и цены</a>
+        <a href="#risk-zones">Пакеты «Зоны риска»</a>
+        <a href="#quiz">Квиз-калькулятор</a>
+        <a href="#cases">Примеры работ и «До / После»</a>
+        <a href="#studio">О боксе и отзывы</a>
+        <a href="#contacts">Адрес и маршрут</a>
+      </nav>
+      <div class="drawer-contacts">
+        <a class="drawer-phone" href="tel:+74950000000" data-phone-link data-phone-text data-source="drawer">+7 (495) 000-00-00</a>
+        <p data-studio-address>Москва, ул. Промышленная, 11, стр. 4</p>
+        <div class="drawer-cta-group">
+          <button
+            type="button"
+            class="btn-solid-white"
+            data-open-modal
+            data-modal-title="Запись на осмотр в бокс"
+            data-modal-context="drawer_booking"
+          >Записаться в бокс</button>
+          <a class="btn-outline-pill" href="https://t.me/monolith_detailing" target="_blank" rel="noopener noreferrer" data-tg-link data-source="drawer">Написать в Telegram</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO (по референсв приоритет.jpg + референс .jpg) -->
+    <section class="hero-section">
+      <div class="container hero-inner">
+        <h1 class="hero-title">Детейлинг без компромиссов</h1>
+        <p class="hero-subtitle">
+          Оклейка полиуретановой плёнкой, восстановительная полировка, керамика и глубокая химчистка салона.<br>
+          Отдельная чистая зона оклейки, оригинальные материалы LLumar и SunTek, гарантия по договору.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#quiz" class="hero-link-cta">
+            <span>Рассчитать стоимость</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            href="https://t.me/monolith_detailing"
+            class="btn-outline-pill"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-tg-link
+            data-source="hero"
+            data-tg-message="Здравствуйте! Хочу узнать стоимость детейлинга для своего автомобиля."
+          >
+            Написать в Telegram
+          </a>
+          <button
+            type="button"
+            class="btn-ghost-hero"
+            data-open-modal
+            data-modal-title="Запись на бесплатный осмотр ЛКП"
+            data-modal-subtitle="Оставьте номер — подберём удобное окно в боксе и рассчитаем смету."
+            data-modal-context="hero_inspection"
+          >
+            Записаться на осмотр
+          </button>
+        </div>
+
+        <div class="hero-car-stage">
+          <img
+            src="./images/hero-car.jpg"
+            alt="Автомобиль в тёмном детейлинг-боксе с зеркальным отражением"
+            class="hero-car-img"
+            width="1280"
+            height="720"
+            fetchpriority="high"
+          >
+        </div>
+
+        <div class="hero-pillars">
+          <div class="hero-pillar">Защита кузова PPF-плёнкой</div>
+          <div class="hero-pillar">Восстановительная полировка и керамика</div>
+          <div class="hero-pillar">Глубокая химчистка салона</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. УСЛУГИ (по референс 2.jpg) -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head-center">
+          <h2 class="section-title">Четыре ключевых направления</h2>
+          <p class="section-lead">
+            Работаем без поточной спешки: каждый автомобиль проходит входной замер толщины ЛКП, двухфазную мойку и подготовку в изолированном боксе.
+          </p>
+        </div>
+
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- 3. ЗОНЫ РИСКА (по тарифный план референс.jpg + интерактивная SVG-схема) -->
+    <section class="section section-risk-zones" id="risk-zones">
+      <div class="rz-watermark" aria-hidden="true">ПАКЕТЫ PPF</div>
+      <div class="container">
+        <div id="risk-zones-app"></div>
+      </div>
+    </section>
+
+    <!-- 4. КВИЗ-КАЛЬКУЛЯТОР (4 шага) -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="pill-badge">Онлайн-калькулятор</span>
+            <h2 class="section-title">Рассчитайте стоимость за 45 секунд</h2>
+          </div>
+          <p class="section-lead-right">
+            Выберите класс авто и задачу — сразу покажем честную вилку цен, срок работ и закрепим бонус при записи с сайта.
+          </p>
+        </div>
+
+        <div id="quiz-app"></div>
+      </div>
+    </section>
+
+    <!-- 5. СЛАЙДЕР ДО / ПОСЛЕ И КЕЙСЫ -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="pill-badge">Живой результат</span>
+            <h2 class="section-title">До и после восстановительной полировки</h2>
+          </div>
+          <p class="section-lead-right">
+            Сдвиньте шторку, чтобы сравнить состояние лака под контрольным светом до коррекции и после трёхэтапной полировки с керамикой.
+          </p>
+        </div>
+
+        <div class="ba-wrapper">
+          <div class="ba-slider" data-before-after>
+            <img src="./images/case-before.jpg" alt="Лакокрасочное покрытие до полировки — паутинка и микроцарапины" class="ba-img ba-before" width="1280" height="720">
+            <div class="ba-after-layer" data-ba-after>
+              <img src="./images/case-after.jpg" alt="Лакокрасочное покрытие после полировки и керамики — зеркальный блеск" class="ba-img ba-after" width="1280" height="720">
+            </div>
+
+            <span class="ba-tag ba-tag-left">До · Риска от моек</span>
+            <span class="ba-tag ba-tag-right">После · Полировка + 9H</span>
+
+            <div
+              class="ba-handle"
+              data-ba-handle
+              role="slider"
+              tabindex="0"
+              aria-label="Сравнение До и После"
+              aria-valuemin="4"
+              aria-valuemax="96"
+              aria-valuenow="52"
+            >
+              <span class="ba-handle-knob" aria-hidden="true">‹ ›</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cases-subhead">
+          <h3>Недавние проекты в боксе</h3>
+          <button
+            type="button"
+            class="btn-outline-pill"
+            data-open-modal
+            data-modal-title="Запись на консультацию по вашему авто"
+            data-modal-subtitle="Назовите модель и год выпуска — покажем аналогичные работы и рассчитаем точную смету."
+            data-modal-context="cases_consult"
+          >Подобрать решение под моё авто</button>
+        </div>
+
+        <div class="cases-grid" id="cases-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. О БОКСЕ, МАТЕРИАЛАХ И ОТЗЫВАХ -->
+    <section class="section" id="studio">
+      <div class="container">
+        <div class="studio-split">
+          <div class="studio-copy">
+            <span class="pill-badge">Уровень студии</span>
+            <h2 class="section-title">Чистый бокс, контроль света и оригинальная химия</h2>
+            <p class="section-lead">
+              Главное отличие профессиональной студии от гаражной оклейки — чистота воздуха, правильный свет и соблюдение технологии сушки.
+            </p>
+            <div class="box-features-grid" id="box-features-grid"></div>
+          </div>
+
+          <div class="studio-visual">
+            <div class="studio-photo-frame">
+              <img src="./images/service-ceramic.jpg" alt="Нанесение керамического состава в чистом боксе студии" loading="lazy" width="800" height="600">
+              <div class="studio-photo-caption">
+                <span>LLumar · SunTek · Gyeon · Koch Chemie</span>
+                <strong>Прямые поставки сертифицированных материалов</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-block">
+          <div class="cases-subhead">
+            <h3>Отзывы клиентов с карт</h3>
+            <span class="reviews-rating">Рейтинг 5,0 на Яндекс.Картах и 2ГИС</span>
+          </div>
+          <div class="reviews-grid" id="reviews-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-container">
+        <div class="section-head-center">
+          <h2 class="section-title">Частые вопросы перед заездом</h2>
+        </div>
+        <div class="faq-list" id="faq-list"></div>
+      </div>
+    </section>
+
+    <!-- 8. КОНТАКТЫ И МАРШРУТ -->
+    <section class="section section-contacts" id="contacts">
+      <div class="container">
+        <div class="contacts-grid">
+          <div class="contacts-card">
+            <span class="pill-badge">Приёмка по записи</span>
+            <h2 class="section-title">Ждём вас на осмотр в боксе</h2>
+            <p class="contacts-address" data-studio-address>Москва, ул. Промышленная, 11, стр. 4 (бокс № 3)</p>
+            <p class="contacts-hours" data-studio-hours>Ежедневно с 10:00 до 21:00</p>
+
+            <div class="contacts-phone-row">
+              <a class="contacts-phone" href="tel:+74950000000" data-phone-link data-phone-text data-source="contacts">+7 (495) 000-00-00</a>
+            </div>
+
+            <div class="contacts-actions">
+              <button
+                type="button"
+                class="btn-solid-white"
+                data-open-modal
+                data-modal-title="Запись на осмотр в бокс"
+                data-modal-context="contacts_booking"
+              >Записаться на осмотр</button>
+              <a
+                class="btn-outline-pill"
+                href="https://t.me/monolith_detailing"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-tg-link
+                data-source="contacts"
+                data-tg-message="Здравствуйте! Подскажите ближайшие свободные окна для записи в бокс."
+              >Telegram</a>
+              <a
+                class="btn-outline-pill"
+                href="https://wa.me/74950000000"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-wa-link
+                data-source="contacts"
+                data-wa-message="Здравствуйте! Хочу проконсультироваться по услугам детейлинга."
+              >WhatsApp</a>
+            </div>
+
+            <a
+              class="navigator-btn"
+              href="https://yandex.ru/maps/?text=Москва%20Промышленная%2011"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-navigator-link
+            >
+              <span>Построить маршрут в Яндекс.Навигаторе</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="map-panel">
+            <div class="map-panel-grid" aria-hidden="true"></div>
+            <div class="map-pin-card">
+              <div class="map-pin-dot"></div>
+              <strong data-studio-name>MONOLITH DETAILING</strong>
+              <span data-studio-address>Москва, ул. Промышленная, 11, стр. 4 (бокс № 3)</span>
+              <small>Удобный заезд с первой линии · Охраняемая парковка</small>
+              <a
+                class="btn-dark-surface"
+                href="https://yandex.ru/maps/?text=Москва%20Промышленная%2011"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-navigator-link
+              >Открыть точку на Яндекс.Картах →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-studio-name>MONOLITH DETAILING</strong>
+        <p data-studio-legal>ИП / ООО «Монолит Детейлинг» · Работаем по договору с гарантией на материалы и монтаж</p>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Услуги</a>
+        <a href="#risk-zones">Зоны риска</a>
+        <a href="#quiz">Калькулятор</a>
+        <a href="#privacy" data-open-privacy>Политика конфиденциальности</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE BAR (< 768px) -->
+  <div class="sticky-mobile-bar" aria-label="Быстрые контакты">
+    <a class="sticky-btn sticky-btn-call" href="tel:+74950000000" data-phone-link data-source="sticky_bar">
+      <span>Позвонить</span>
+    </a>
+    <a
+      class="sticky-btn sticky-btn-tg"
+      href="https://t.me/monolith_detailing"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-tg-link
+      data-source="sticky_bar"
+      data-tg-message="Здравствуйте! Хочу рассчитать стоимость детейлинга."
+    >
+      <span>Telegram</span>
+    </a>
+    <a
+      class="sticky-btn sticky-btn-wa"
+      href="https://wa.me/74950000000"
+      target="_blank"
+      rel="noopener noreferrer"
+      data-wa-link
+      data-source="sticky_bar"
+      data-wa-message="Здравствуйте! Хочу рассчитать стоимость детейлинга."
+    >
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- КОНТЕКСТНАЯ МОДАЛКА ЗАЯВКИ -->
+  <div class="modal-backdrop" id="lead-modal" role="dialog" aria-modal="true" aria-labelledby="lead-modal-title" hidden>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть окно">×</button>
+      <span class="modal-context-badge" data-modal-context>Без навязанных услуг · Осмотр 15 минут</span>
+      <h2 class="modal-title" id="lead-modal-title" data-modal-title>Запись на осмотр в бокс</h2>
+      <p class="modal-subtitle" data-modal-subtitle>Оставьте телефон — мастер перезвонит в течение 10 минут и сориентирует по окнам.</p>
+
+      <form class="modal-form" novalidate>
+        <input type="hidden" name="ctaContext" value="modal">
+        <input type="hidden" name="summary" value="">
+        <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <label class="field-group">
+          <span>Телефон *</span>
+          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required autocomplete="tel">
+        </label>
+
+        <label class="field-group">
+          <span>Ваше имя</span>
+          <input type="text" name="name" placeholder="Как к вам обращаться" autocomplete="name">
+        </label>
+
+        <label class="field-group">
+          <span>Услуга</span>
+          <select name="service">
+            <option value="ppf">Оклейка полиуретановой плёнкой (PPF)</option>
+            <option value="polish">Восстановительная полировка</option>
+            <option value="ceramic">Керамическая защита</option>
+            <option value="interior">Глубокая химчистка салона</option>
+            <option value="complex">Комплексная защита / консультация</option>
+          </select>
+        </label>
+
+        <label class="field-group">
+          <span>Автомобиль (по желанию)</span>
+          <input type="text" name="carModel" placeholder="Например: Porsche Cayenne / LiXiang L9">
+        </label>
+
+        <label class="checkbox-field">
+          <input type="checkbox" name="consent" checked>
+          <span>Согласен на обработку заявки</span>
+        </label>
+
+        <div class="form-error" data-form-error hidden></div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-solid-white btn-full">Отправить заявку</button>
+          <a class="btn-outline-pill btn-full" href="#" target="_blank" rel="noopener noreferrer" data-modal-tg>
+            Или написать сразу в Telegram
+          </a>
+        </div>
+      </form>
+
+      <div class="modal-success" data-modal-success hidden>
+        <div class="quiz-success-icon">✓</div>
+        <h3>Заявка принята</h3>
+        <p>Мастер студии перезвонит вам в течение 10 минут в рабочее время, либо вы можете сразу отправить фото авто в Telegram.</p>
+        <button type="button" class="btn-solid-white" data-close-modal>Вернуться на сайт</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- МОДАЛКА ПОЛИТИКИ КОНФИДЕНЦИАЛЬНОСТИ -->
+  <div class="modal-backdrop" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-title" hidden>
+    <div class="modal-dialog modal-dialog-wide">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть окно">×</button>
+      <h2 class="modal-title" id="privacy-title">Политика обработки заявок</h2>
+      <div class="privacy-body">
+        <p>Контактные данные (номер телефона, имя, модель автомобиля), переданные через формы обратной связи и калькулятор на сайте, используются исключительно для расчёта стоимости услуг детейлинга и согласования времени заезда в студию.</p>
+        <p>Мы не передаём номера третьим лицам и не рассылаем спам. Для удаления или уточнения данных обратитесь по контактам студии, указанным на сайте.</p>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
